@@ -1,5 +1,7 @@
 # kuznyechik-encryptor
 
+![CI](https://github.com/Dzh1n/kuznyechik-encryptor/actions/workflows/ci.yml/badge.svg)
+
 Настольная программа на Java Swing, которая шифрует и расшифровывает файлы блочным шифром
 «Кузнечик» (ГОСТ 34.12-2018). Шифр реализован в одном классе, внешних библиотек нет.
 
