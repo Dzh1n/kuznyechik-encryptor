@@ -1,0 +1,14 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Сборка
+out/
+build/
+*.class
+*.jar
+
+# Файлы от TestFileGenerator
+test_key.txt
+test_input.txt

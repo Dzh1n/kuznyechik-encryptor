@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '11'
+
+      - name: Сборка
+        run: bash build.sh
+
+      - name: Автопроверка (контрольный пример ГОСТ, round-trip, короткий ключ)
+        run: java -Djava.awt.headless=true -cp out SelfTest
